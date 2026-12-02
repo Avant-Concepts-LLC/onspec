@@ -5,7 +5,8 @@
   <url><loc>https://onspec.sh/writing-specs</loc><lastmod>2026-08-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://onspec.sh/report</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <!-- blog:start -->
-  <url><loc>https://onspec.sh/blog</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://onspec.sh/blog</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://onspec.sh/blog/swe-bench-leaderboard-reward-hacking</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://onspec.sh/blog/spec-schemas-vs-instruction-files</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://onspec.sh/blog/spec-driven-dev-verdict-gap</loc><lastmod>2026-10-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://onspec.sh/blog/coding-agent-evaluation-splinters</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
